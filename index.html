@@ -1,1 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industrial Designer Portfolio | 工業設計作品集</title>
+    <!-- 引入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            plight: '#B6B9FF', /* 亮紫色 */
+                            pdark: '#8A6BBE',  /* 暗紫色 */
+                            blight: '#F1EAD7', /* 亮米色 */
+                            bdark: '#D4C4A8',  /* 暗米色 */
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- 引入 Google Fonts (Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Lucide Icons 圖示庫 -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #F1EAD7; /* 亮米色 */
+            color: #8A6BBE; /* 暗紫色 */
+        }
+    </style>
+</head>
+<body class="selection:bg-brand-plight selection:text-brand-pdark">
 
+    <!-- 導覽列 -->
+    <nav class="fixed top-0 left-0 w-full bg-brand-blight/80 backdrop-blur-md border-b border-brand-bdark/30 z-50">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="text-lg font-semibold tracking-widest uppercase text-brand-pdark">DESIGNER.</a>
+            <div class="flex space-x-8 text-sm uppercase tracking-wider text-brand-pdark/70 font-medium">
+                <a href="#projects" class="hover:text-brand-plight transition-colors duration-300">Works</a>
+                <a href="#about" class="hover:text-brand-plight transition-colors duration-300">About</a>
+                <a href="#contact" class="hover:text-brand-plight transition-colors duration-300">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero 區塊 -->
+    <section class="min-h-screen flex items-center pt-20 px-6 max-w-6xl mx-auto">
+        <div class="max-w-3xl">
+            <p class="text-sm uppercase tracking-widest text-brand-pdark/60 mb-4 font-semibold">Industrial Designer</p>
+            <h1 class="text-4xl md:text-6xl font-light leading-tight tracking-tight text-brand-pdark mb-8">
+                用簡潔的線條與材質，<br>
+                重新定義日常器物的溫度。
+            </h1>
+            <p class="text-lg text-brand-pdark/80 font-light mb-12 max-w-xl leading-relaxed">
+                專注於產品外觀美學與人體工學的完美結合。我深信好的設計是誠實的、內斂的，並且能夠經受時間的考驗。
+            </p>
+            <a href="#projects" class="inline-flex items-center space-x-2 text-sm uppercase tracking-widest border-b border-brand-pdark pb-2 text-brand-pdark hover:text-brand-plight hover:border-brand-plight transition-all duration-300 group">
+                <span>瀏覽精選作品</span>
+                <i data-lucide="arrow-right" class="w-4 h-4 transform group-hover:translate-x-1 transition-transform"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- 精選作品區塊 -->
+    <section id="projects" class="py-32 border-t border-brand-bdark/30 px-6 max-w-6xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-20">
+            <div>
+                <p class="text-xs uppercase tracking-widest text-brand-pdark/60 mb-3">Selected Works</p>
+                <h2 class="text-3xl font-light tracking-tight text-brand-pdark">精選專案</h2>
+            </div>
+            <p class="text-brand-pdark/60 font-light text-sm mt-4 md:mt-0">探索功能、形式與材質的交界點。</p>
+        </div>
+
+        <!-- 作品網格 -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-24">
+            
+            <!-- 作品一 -->
+            <div class="group cursor-pointer">
+                <div class="aspect-[4/3] w-full bg-brand-bdark/20 overflow-hidden relative mb-6 rounded-sm border border-brand-bdark/20">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1200&q=80" 
+                         alt="Project 1" 
+                         class="w-full h-full object-cover grayscale mix-blend-multiply opacity-80 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700 ease-out">
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="text-lg font-medium text-brand-pdark group-hover:text-brand-plight transition-colors duration-300">Aero 降噪耳機</h3>
+                        <p class="text-sm text-brand-pdark/60 mt-1">消費性電子 / 概念設計</p>
+                    </div>
+                    <span class="text-xs font-mono text-brand-pdark/50 uppercase tracking-widest">2025</span>
+                </div>
+            </div>
+
+            <!-- 作品二 -->
+            <div class="group cursor-pointer">
+                <div class="aspect-[4/3] w-full bg-brand-bdark/20 overflow-hidden relative mb-6 rounded-sm border border-brand-bdark/20">
+                    <img src="https://images.unsplash.com/photo-1581087933803-7e24d17e653e?auto=format&fit=crop&w=1200&q=80" 
+                         alt="Project 2" 
+                         class="w-full h-full object-cover grayscale mix-blend-multiply opacity-80 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700 ease-out">
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="text-lg font-medium text-brand-pdark group-hover:text-brand-plight transition-colors duration-300">Oasis 陶瓷加濕器</h3>
+                        <p class="text-sm text-brand-pdark/60 mt-1">家居生活 / 量產專案</p>
+                    </div>
+                    <span class="text-xs font-mono text-brand-pdark/50 uppercase tracking-widest">2026</span>
+                </div>
+            </div>
+
+            <!-- 作品三 -->
+            <div class="group cursor-pointer">
+                <div class="aspect-[4/3] w-full bg-brand-bdark/20 overflow-hidden relative mb-6 rounded-sm border border-brand-bdark/20">
+                    <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=80" 
+                         alt="Project 3" 
+                         class="w-full h-full object-cover grayscale mix-blend-multiply opacity-80 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700 ease-out">
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="text-lg font-medium text-brand-pdark group-hover:text-brand-plight transition-colors duration-300">Sol 便攜式藍牙喇叭</h3>
+                        <p class="text-sm text-brand-pdark/60 mt-1">戶外科技 / 結構與外觀設計</p>
+                    </div>
+                    <span class="text-xs font-mono text-brand-pdark/50 uppercase tracking-widest">2024</span>
+                </div>
+            </div>
+
+            <!-- 作品四 -->
+            <div class="group cursor-pointer">
+                <div class="aspect-[4/3] w-full bg-brand-bdark/20 overflow-hidden relative mb-6 rounded-sm border border-brand-bdark/20">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1200&q=80" 
+                         alt="Project 4" 
+                         class="w-full h-full object-cover grayscale mix-blend-multiply opacity-80 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700 ease-out">
+                </div>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="text-lg font-medium text-brand-pdark group-hover:text-brand-plight transition-colors duration-300">Monolith 鋁合金邊桌</h3>
+                        <p class="text-sm text-brand-pdark/60 mt-1">家具設計 / 獨立品牌合作</p>
+                    </div>
+                    <span class="text-xs font-mono text-brand-pdark/50 uppercase tracking-widest">2025</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 關於我區塊 -->
+    <section id="about" class="py-32 border-t border-brand-bdark/30 bg-brand-bdark text-brand-pdark px-6">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-12">
+            <div class="md:col-span-4">
+                <p class="text-xs uppercase tracking-widest text-brand-blight/70 mb-3">About Me</p>
+                <h2 class="text-3xl font-light tracking-tight text-brand-blight">關於我</h2>
+            </div>
+            <div class="md:col-span-8 text-brand-blight/90 font-light leading-relaxed text-base space-y-6 max-w-2xl">
+                <p>
+                    我是 [你的名字]，一名專注於產品語意與永續材質的工業設計師。擁有多年的產品開發經驗，從前期的消費者洞察、草圖繪製、3D 建模與渲染，到後期的打樣與量產跟進，皆有完整實務經驗。
+                </p>
+                <p>
+                    我傾向去除不必要的裝飾，讓產品回歸最自然的形式。我熱愛探討不同硬度、質感的材質交界，並藉由細微的圓角半徑與幾何變化，創造出直覺且富有情感的使用體驗。
+                </p>
+                <div class="pt-8 grid grid-cols-2 gap-8 text-sm">
+                    <div>
+                        <h4 class="font-semibold text-brand-blight uppercase tracking-wider mb-3">設計硬實力</h4>
+                        <ul class="space-y-2 text-brand-blight/70">
+                            <li>Rhino / SolidWorks</li>
+                            <li>KeyShot 渲染</li>
+                            <li>3D Printing & Prototyping</li>
+                            <li>CMF 規格定義</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-brand-blight uppercase tracking-wider mb-3">曾獲獎項 / 經歷</h4>
+                        <ul class="space-y-2 text-brand-blight/70">
+                            <li>iF Design Award (Concept)</li>
+                            <li>Red Dot Design Award</li>
+                            <li>[前任職公司或職稱]</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 聯絡與頁尾 -->
+    <section id="contact" class="py-32 border-t border-brand-bdark/30 bg-brand-pdark text-brand-blight px-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row md:items-center justify-between">
+            <div class="mb-12 md:mb-0">
+                <p class="text-xs uppercase tracking-widest text-brand-plight mb-3">Get in Touch</p>
+                <h2 class="text-4xl font-light tracking-tight mb-4 text-white">聊聊你的下一個專案</h2>
+                <p class="text-brand-blight/80 font-light">期待與對設計同樣有堅持的你，共同打造卓越的產品。</p>
+            </div>
+            <div>
+                <a href="mailto:your.email@example.com" class="inline-flex items-center space-x-3 text-lg font-light tracking-wider hover:text-brand-plight transition-colors duration-300 text-white">
+                    <span>your.email@example.com</span>
+                    <i data-lucide="arrow-up-right" class="w-5 h-5 text-brand-plight"></i>
+                </a>
+                <div class="flex space-x-6 mt-8 text-brand-blight/50">
+                    <a href="https://github.com" target="_blank" class="hover:text-white transition-colors"><i data-lucide="github" class="w-5 h-5"></i></a>
+                    <a href="#" class="hover:text-white transition-colors"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
+                    <a href="#" class="hover:text-white transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-6xl mx-auto border-t border-brand-pdark/40 mt-24 pt-8 text-xs text-brand-blight/40 flex justify-between">
+            <p>© 2026 DESIGNER. All rights reserved.</p>
+            <p>Designed with Soft Purple & Cream</p>
+        </div>
+    </section>
+
+    <!-- 初始化 Lucide 圖示 -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
